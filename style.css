@@ -1,0 +1,139 @@
+/* Final Full Style for Ashimova Ruzana | DJ-2503 */
+
+:root {
+    --soft-pink: #fff0f3;
+    --deep-pink: #ffafbd;
+    --accent-blue: #2193b0;
+    --text-color: #334155;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Устанавливаем нежно-розовый фон на весь сайт */
+    background-color: var(--soft-pink) !important;
+    background: linear-gradient(135deg, #fff0f3 0%, #ffdde1 100%) !important;
+    color: var(--text-color);
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* Navigation */
+.navbar {
+    background: rgba(255, 240, 243, 0.8) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--deep-pink);
+}
+
+.navbar-brand {
+    color: var(--accent-blue) !important;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Hero Section */
+.hero {
+    height: 40vh;
+    background: linear-gradient(to right, var(--deep-pink), var(--accent-blue)) !important;
+    border-radius: 0 0 40px 40px;
+    color: white !important;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Gallery Buttons */
+.btn-filter {
+    border: 2px solid var(--accent-blue) !important;
+    color: var(--accent-blue) !important;
+    margin: 5px;
+    border-radius: 25px;
+    transition: 0.3s;
+    background: transparent;
+}
+
+.btn-filter.active, .btn-filter:hover {
+    background: var(--accent-blue) !important;
+    color: white !important;
+}
+
+/* Image Gallery */
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out;
+    border: 3px solid white;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.03);
+    border-color: var(--deep-pink);
+}
+
+/* Form Section - No white background */
+.contact-section {
+    background: rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--deep-pink);
+    padding: 40px;
+    border-radius: 30px;
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.6) !important;
+    border: 1px solid var(--deep-pink) !important;
+    border-radius: 10px;
+}
+
+.btn-submit {
+    background: linear-gradient(45deg, var(--accent-blue), var(--deep-pink)) !important;
+    color: white !important;
+    border: none !important;
+    padding: 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+    background: transparent !important;
+    color: var(--text-color);
+    border-top: 1px solid rgba(255, 175, 189, 0.2);
+}
+
+/* Modal Pop-up */
+.custom-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0; 
+    top: 0;
+    width: 100%; 
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.modal-card {
+    background: white !important;
+    width: 350px;
+    margin: 15vh auto;
+    padding: 30px;
+    border-radius: 20px;
+    position: relative;
+    text-align: center;
+}
+
+.close-btn {
+    position: absolute; 
+    right: 20px; 
+    top: 10px;
+    font-size: 30px; 
+    cursor: pointer;
+    color: var(--text-color);
+}
